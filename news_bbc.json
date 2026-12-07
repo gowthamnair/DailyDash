@@ -1,9 +1,15 @@
 [
     {
-        "title": "Eisenkot says he's ready to form Israeli government",
+        "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
         "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-        "published": "Mon, 07 Dec 2026 01:32:32 GMT"
+        "published": "Mon, 07 Dec 2026 09:34:52 GMT"
+    },
+    {
+        "title": "Zelensky warns UK that Russia 'hates you'",
+        "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
+        "published": "Mon, 07 Dec 2026 07:41:57 GMT"
     },
     {
         "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -12,28 +18,16 @@
         "published": "Mon, 07 Dec 2026 00:45:21 GMT"
     },
     {
-        "title": "One year on from Bondi Beach shooting, Australia remembers",
-        "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
-        "published": "Sun, 06 Dec 2026 13:04:25 GMT"
-    },
-    {
-        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-        "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
-        "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+        "published": "Mon, 07 Dec 2026 04:25:00 GMT"
     },
     {
         "title": "New Yorkers march to honour immigrant chef killed in subway attack",
         "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-        "published": "Sun, 06 Dec 2026 16:45:33 GMT"
-    },
-    {
-        "title": "Hamas military chief killed in overnight Gaza strike",
-        "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-        "published": "Sun, 06 Dec 2026 12:17:02 GMT"
+        "published": "Mon, 07 Dec 2026 09:27:38 GMT"
     },
     {
         "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
@@ -42,10 +36,40 @@
         "published": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
+        "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+        "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+        "published": "Mon, 07 Dec 2026 07:39:15 GMT"
+    },
+    {
+        "title": "South Africa's ports face fresh disruption after cyber threat",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/30e2/live/97c73750-f210-11f1-aa37-a9310bdd8731.jpg",
+        "published": "Mon, 07 Dec 2026 08:37:10 GMT"
+    },
+    {
+        "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+        "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg",
+        "published": "Mon, 07 Dec 2026 10:27:14 GMT"
+    },
+    {
         "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
         "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg",
         "published": "Sun, 06 Dec 2026 17:18:09 GMT"
+    },
+    {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+        "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+    },
+    {
+        "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+        "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
+        "published": "Mon, 07 Dec 2026 07:11:13 GMT"
     },
     {
         "title": "Gambian president wins third term in tight election",
@@ -60,33 +84,9 @@
         "published": "Sun, 06 Dec 2026 17:18:08 GMT"
     },
     {
-        "title": "Chicago Med star Marlyne Barrett dies aged 48",
-        "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-        "published": "Sun, 06 Dec 2026 12:09:52 GMT"
-    },
-    {
-        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-        "published": "Sun, 06 Dec 2026 14:08:35 GMT"
-    },
-    {
         "title": "Surfer dies in shark attack in eastern Australia",
         "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a7fe/live/831aa230-f1c8-11f1-aaf7-65b2a1633953.jpg",
         "published": "Sun, 06 Dec 2026 13:24:41 GMT"
-    },
-    {
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-        "published": "Sun, 06 Dec 2026 03:21:21 GMT"
-    },
-    {
-        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-        "published": "Sun, 06 Dec 2026 10:51:18 GMT"
     }
 ]
