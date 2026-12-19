@@ -24,12 +24,6 @@
         "published": "Sat, 19 Dec 2026 19:07:20 GMT"
     },
     {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "published": "Sat, 19 Dec 2026 05:13:33 GMT"
-    },
-    {
         "title": "US says thousands of Somali refugees could be deported",
         "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
@@ -48,10 +42,16 @@
         "published": "Sat, 19 Dec 2026 12:37:58 GMT"
     },
     {
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-        "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-        "published": "Sat, 19 Dec 2026 00:12:39 GMT"
+        "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+        "published": "Sat, 19 Dec 2026 20:38:17 GMT"
+    },
+    {
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+        "published": "Sat, 19 Dec 2026 05:13:33 GMT"
     },
     {
         "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -60,22 +60,16 @@
         "published": "Sat, 19 Dec 2026 13:01:23 GMT"
     },
     {
-        "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-        "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
-        "published": "Sat, 19 Dec 2026 03:33:24 GMT"
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+        "published": "Sat, 19 Dec 2026 00:12:39 GMT"
     },
     {
         "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
         "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
         "published": "Sat, 19 Dec 2026 01:13:58 GMT"
-    },
-    {
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-        "published": "Fri, 18 Dec 2026 19:55:02 GMT"
     },
     {
         "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
@@ -88,5 +82,11 @@
         "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
         "published": "Thu, 17 Dec 2026 07:52:54 GMT"
+    },
+    {
+        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+        "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
+        "published": "Fri, 18 Dec 2026 14:21:37 GMT"
     }
 ]
